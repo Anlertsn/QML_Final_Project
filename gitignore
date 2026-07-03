@@ -1,0 +1,27 @@
+# Virtual environments
+qml_env/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated result files
+*.csv
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# OpenML / dataset cache (madelon_test.py downloads via fetch_openml)
+scikit_learn_data/
